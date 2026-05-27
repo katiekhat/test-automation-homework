@@ -1,1 +1,1 @@
-# test-automation-homework
+# test-automation-homework Ketevan Khatiashvili
